@@ -6,12 +6,11 @@ namespace fs = std::filesystem;
 namespace vgit::Consts {
 constexpr size_t commit_hash_length{40uz};
 
-constexpr std::string_view BOOM{
-    "    ____  ____  ____  __  ___   __\n"
-    "   / __ )/ __ \\/ __ \\/  |/  /  / /\n"
-    "  / __  / / / / / / / /|_/ /  / / \n"
-    " / /_/ / /_/ / /_/ / /  / /  /_/  \n"
-    "/_____/\\____/\\____/_/  /_/  (_)   \n"};
+constexpr std::string_view BOOM{"    ____  ____  ____  __  ___   __\n"
+                                "   / __ )/ __ \\/ __ \\/  |/  /  / /\n"
+                                "  / __  / / / / / / / /|_/ /  / / \n"
+                                " / /_/ / /_/ / /_/ / /  / /  /_/  \n"
+                                "/_____/\\____/\\____/_/  /_/  (_)   \n"};
 
 constexpr std::string_view empty_json_list{"[]"};
 constexpr std::string_view empty_json_dict{"{}"};
@@ -37,4 +36,4 @@ const fs::path p_branch_info_path{"branch_info.json"};
 const fs::path p_commit_message_path{".commit_message.txt"};
 
 constexpr __mode_t VGIT_PERMS{0777U};
-}  // namespace vgit::Consts
+} // namespace vgit::Consts

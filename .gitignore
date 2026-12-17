@@ -1,4 +1,5 @@
 .vgit
 a.out
 # CLI11.hpp
-.vscode
+.vscode/
+.clangd
